@@ -1,0 +1,6 @@
+{
+  "name": "Server Component Inventory",
+  "description": "A management system for server component slot counts and inventory tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
